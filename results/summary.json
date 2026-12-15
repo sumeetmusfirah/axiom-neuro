@@ -2,7 +2,7 @@
   "generated": "2026-12-14T23:03:34.718410+00:00",
   "episodes_ok": 19957,
   "failed_attempts": 285,
-  "queued": 249,
+  "queued": 689,
   "gates": {
     "fit_validated": {
       "passed": true,
@@ -1878,6 +1878,12 @@
       "params_b": 8.0,
       "added": "2026-11-04",
       "digest": "dc35e8d9c606"
+    },
+    {
+      "name": "qwen3.5:4b",
+      "params_b": 4.0,
+      "added": "2026-12-15",
+      "digest": "d8b0f5e9760c"
     }
   ],
   "waves": []

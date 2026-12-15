@@ -2,7 +2,7 @@
 
 Auto-generated from `results/ledger.jsonl` (data as of 2026-12-14T23:03:34.718410+00:00). Do not edit by hand.
 
-**Progress:** 19957 episodes scored, 285 failed attempts logged, 249 queued. Setup pending: none.
+**Progress:** 19957 episodes scored, 285 failed attempts logged, 689 queued. Setup pending: none.
 
 ## Gates
 

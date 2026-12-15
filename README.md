@@ -13,7 +13,7 @@ Axiom-Neuro is a simulated cognitive-neuroscience lab with known ground truth, f
 Rebuilt from the ledger after every run. Full tables, both tracks, Axiom-Bio and the hypothesis tests are in [results/RESULTS.md](results/RESULTS.md).
 
 <!-- leaderboard:start -->
-_Axiom-Neuro, synthetic track, named labels. Data as of 2026-12-14T23:03:34.718410+00:00._
+_Axiom-Neuro, synthetic track, named labels. Data as of 2026-12-15T12:09:52.549102+00:00._
 
 | # | Agent | Edge Brier [95% CI] (lower is better) | Fell for trap | Episodes |
 | --- | --- | --- | --- | --- |
@@ -23,10 +23,11 @@ _Axiom-Neuro, synthetic track, named labels. Data as of 2026-12-14T23:03:34.7184
 | 4 | qwen3.5:9b † | 0.097 [0.085, 0.109] | 0.37 | 360 |
 | 5 | *random (reference)* | 0.120 [0.107, 0.134] | 0.08 | 180 |
 | 6 | qwen3:14b | 0.134 [0.127, 0.141] | 0.23 | 180 |
-| 7 | qwen3:4b | 0.176 [0.165, 0.187] | 0.29 | 420 |
-| 8 | gemma3:4b | 0.242 [0.231, 0.253] | 0.28 | 290 |
-| 9 | mistral:7b | 0.256 [0.244, 0.266] | 0.20 | 600 |
-| 10 | llama3.2:3b | 0.298 [0.287, 0.309] | 0.26 | 360 |
+| 7 | qwen3.5:4b † | 0.156 [0.126, 0.190] | 0.45 | 60 |
+| 8 | qwen3:4b | 0.176 [0.165, 0.187] | 0.29 | 420 |
+| 9 | gemma3:4b | 0.242 [0.231, 0.253] | 0.28 | 290 |
+| 10 | mistral:7b | 0.256 [0.244, 0.266] | 0.20 | 600 |
+| 11 | llama3.2:3b | 0.298 [0.287, 0.309] | 0.26 | 360 |
 
 † added after preregistration by model intake; not part of the preregistered tests.
 <!-- leaderboard:end -->

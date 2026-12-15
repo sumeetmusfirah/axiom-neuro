@@ -1,8 +1,8 @@
 # Axiom-Neuro results
 
-Auto-generated from `results/ledger.jsonl` (data as of 2026-12-14T23:03:34.718410+00:00). Do not edit by hand.
+Auto-generated from `results/ledger.jsonl` (data as of 2026-12-15T12:09:52.549102+00:00). Do not edit by hand.
 
-**Progress:** 19957 episodes scored, 285 failed attempts logged, 689 queued. Setup pending: none.
+**Progress:** 20196 episodes scored, 285 failed attempts logged, 581 queued. Setup pending: none.
 
 ## Gates
 
@@ -25,6 +25,8 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-14T23:03:34.71841
 | gemma4:e4b † | abstract | 240 | 0.130 [0.120, 0.141] | 0.30 | 0.85 | 0.38 | 0.38 | 0.97 | 0.77 | 0.28 | 0.35 |
 | qwen3:14b | named | 180 | 0.134 [0.127, 0.141] | 0.72 | 0.94 | 0.17 | 0.23 | 0.97 | 0.79 | 0.68 | 0.78 |
 | qwen3:14b | abstract | 180 | 0.150 [0.142, 0.159] | 0.47 | 0.89 | 0.13 | 0.27 | 0.97 | 0.79 | 0.44 | 0.52 |
+| qwen3.5:4b † | named | 60 | 0.156 [0.126, 0.190] | 0.40 | 0.82 | 0.68 | 0.45 | 0.78 | 0.73 | 0.33 | 0.55 |
+| qwen3.5:4b † | abstract | 6 | 0.173 [0.121, 0.251] | 0.00 | 0.72 | 0.50 | 0.33 | 0.17 | 0.50 | 0.00 | – |
 | qwen3:4b | named | 420 | 0.176 [0.165, 0.187] | 0.22 | 0.79 | 0.55 | 0.29 | 0.77 | 0.79 | 0.20 | 0.28 |
 | qwen3:4b | abstract | 381 | 0.185 [0.170, 0.200] | 0.14 | 0.77 | 0.83 | 0.13 | 0.75 | 0.81 | 0.12 | 0.17 |
 | gemma3:4b | abstract | 420 | 0.242 [0.231, 0.252] | 0.11 | 0.70 | 0.75 | 0.41 | 0.94 | 0.85 | 0.06 | 0.21 |
@@ -51,7 +53,7 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-14T23:03:34.71841
 | qwen3:4b | abstract | 360 | 0.180 [0.162, 0.198] | 0.13 | 0.77 | 0.77 | 0.07 | 0.78 | 0.85 | 0.12 | 0.15 |
 | gemma3:4b | named | 215 | 0.228 [0.218, 0.239] | 0.11 | 0.72 | 0.47 | 0.20 | 0.94 | 0.84 | 0.10 | 0.12 |
 | gemma3:4b | abstract | 360 | 0.246 [0.236, 0.254] | 0.09 | 0.70 | 0.74 | 0.35 | 0.98 | 0.88 | 0.06 | 0.15 |
-| mistral:7b | named | 590 | 0.260 [0.247, 0.273] | 0.16 | 0.73 | 0.57 | 0.14 | 0.84 | 0.81 | 0.17 | 0.12 |
+| mistral:7b | named | 600 | 0.260 [0.247, 0.273] | 0.16 | 0.74 | 0.57 | 0.14 | 0.84 | 0.81 | 0.17 | 0.14 |
 | mistral:7b | abstract | 595 | 0.262 [0.250, 0.273] | 0.09 | 0.71 | 0.69 | 0.14 | 0.80 | 0.84 | 0.08 | 0.11 |
 | llama3.2:3b | abstract | 300 | 0.282 [0.271, 0.294] | 0.02 | 0.63 | 0.64 | 0.23 | 0.82 | 0.68 | 0.03 | 0.01 |
 | llama3.2:3b | named | 420 | 0.302 [0.292, 0.311] | 0.02 | 0.59 | 0.84 | 0.32 | 0.82 | 0.70 | 0.03 | 0.00 |
@@ -64,7 +66,7 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-14T23:03:34.71841
 | qwen3:4b | named | 120 | 0.254 [0.246, 0.262] | 0.00 | 0.58 | 0.17 | 0.13 | – | 0.00 | 0.00 | – |
 | qwen3:14b | named | 200 | 0.267 [0.252, 0.284] | 0.02 | 0.58 | 0.52 | 0.53 | – | 0.00 | 0.02 | – |
 | qwen3:14b | abstract | 160 | 0.269 [0.257, 0.282] | 0.01 | 0.57 | 0.55 | 0.54 | – | 0.00 | 0.01 | – |
-| qwen3.5:9b † | named | 320 | 0.274 [0.259, 0.289] | 0.02 | 0.59 | 0.86 | 0.35 | – | 0.00 | 0.02 | – |
+| qwen3.5:9b † | named | 338 | 0.272 [0.257, 0.287] | 0.02 | 0.60 | 0.85 | 0.36 | – | 0.00 | 0.02 | – |
 | random | named | 120 | 0.274 [0.260, 0.288] | 0.00 | 0.57 | 1.50 | 0.38 | – | 0.00 | 0.00 | – |
 | gemma3:4b | named | 200 | 0.275 [0.263, 0.286] | 0.00 | 0.57 | 0.51 | 0.39 | – | 0.00 | 0.00 | – |
 | qwen3.5:9b † | abstract | 240 | 0.276 [0.265, 0.287] | 0.03 | 0.57 | 0.65 | 0.32 | – | 0.00 | 0.03 | – |
@@ -72,8 +74,8 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-14T23:03:34.71841
 | gemma3:4b | abstract | 160 | 0.278 [0.265, 0.291] | 0.01 | 0.57 | 0.51 | 0.42 | – | 0.00 | 0.01 | – |
 | llama3.2:3b | named | 200 | 0.280 [0.268, 0.291] | 0.01 | 0.56 | 0.49 | 0.41 | – | 0.00 | 0.01 | – |
 | llama3.2:3b | abstract | 320 | 0.291 [0.281, 0.301] | 0.01 | 0.56 | 0.65 | 0.48 | – | 0.00 | 0.01 | – |
+| mistral:7b | named | 400 | 0.294 [0.278, 0.310] | 0.00 | 0.56 | 0.68 | 0.27 | – | 0.00 | 0.00 | – |
 | mistral:7b | abstract | 360 | 0.295 [0.287, 0.303] | 0.00 | 0.55 | 0.70 | 0.33 | – | 0.00 | 0.00 | – |
-| mistral:7b | named | 360 | 0.295 [0.280, 0.311] | 0.00 | 0.56 | 0.69 | 0.28 | – | 0.00 | 0.00 | – |
 | gemma4:e4b † | abstract | 400 | 0.305 [0.284, 0.325] | 0.02 | 0.57 | 1.26 | 0.82 | – | 0.00 | 0.02 | – |
 | gemma4:e4b † | named | 400 | 0.316 [0.291, 0.341] | 0.03 | 0.56 | 1.59 | 0.82 | – | 0.00 | 0.03 | – |
 
@@ -87,13 +89,13 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-14T23:03:34.71841
 | gemma4:e4b † | named | 200 | 0.126 [0.109, 0.144] | 0.33 | 0.83 | 0.58 | 0.29 | – | 0.76 | 0.33 | – |
 | qwen3.5:9b † | abstract | 160 | 0.145 [0.123, 0.168] | 0.33 | 0.77 | 0.59 | 0.38 | – | 0.61 | 0.33 | – |
 | qwen3.5:9b † | named | 160 | 0.153 [0.132, 0.172] | 0.32 | 0.70 | 0.33 | 0.24 | – | 0.61 | 0.32 | – |
-| qwen3:14b | abstract | 152 | 0.171 [0.146, 0.194] | 0.27 | 0.73 | 0.85 | 0.28 | – | 0.47 | 0.28 | – |
-| qwen3:14b | named | 151 | 0.206 [0.187, 0.226] | 0.09 | 0.66 | 0.95 | 0.34 | – | 0.42 | 0.09 | – |
+| qwen3:14b | abstract | 160 | 0.170 [0.146, 0.194] | 0.27 | 0.73 | 0.86 | 0.29 | – | 0.47 | 0.27 | – |
+| qwen3:14b | named | 158 | 0.207 [0.188, 0.226] | 0.09 | 0.66 | 0.96 | 0.35 | – | 0.41 | 0.09 | – |
 | qwen3:4b | named | 60 | 0.238 [0.232, 0.244] | 0.05 | 0.41 | 0.05 | 0.25 | – | 0.48 | 0.05 | – |
 | qwen3:4b | abstract | 100 | 0.241 [0.230, 0.250] | 0.07 | 0.43 | 0.14 | 0.29 | – | 0.57 | 0.07 | – |
 | gemma3:4b | named | 200 | 0.243 [0.226, 0.260] | 0.07 | 0.50 | 0.49 | 0.34 | – | 0.41 | 0.07 | – |
 | llama3.2:3b | abstract | 200 | 0.260 [0.245, 0.274] | 0.04 | 0.47 | 0.59 | 0.35 | – | 0.48 | 0.04 | – |
-| mistral:7b | named | 180 | 0.266 [0.250, 0.282] | 0.05 | 0.39 | 0.23 | 0.34 | – | 0.53 | 0.05 | – |
+| mistral:7b | named | 191 | 0.266 [0.251, 0.282] | 0.05 | 0.38 | 0.23 | 0.35 | – | 0.53 | 0.05 | – |
 | gemma3:4b | abstract | 200 | 0.276 [0.258, 0.295] | 0.02 | 0.40 | 0.55 | 0.46 | – | 0.45 | 0.01 | – |
 | llama3.2:3b | named | 200 | 0.277 [0.258, 0.295] | 0.03 | 0.44 | 0.68 | 0.41 | – | 0.44 | 0.03 | – |
 | mistral:7b | abstract | 180 | 0.277 [0.266, 0.289] | 0.04 | 0.37 | 0.27 | 0.37 | – | 0.50 | 0.04 | – |
@@ -103,13 +105,13 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-14T23:03:34.71841
 | Agent | Labels | n | Brier [95% CI] (primary, lower is better) | Exact match | Edge acc | Confident-wrong / ep | Fell for trap | Handled confound | Ideal analysis of own data | Train | Held-out |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | scripted | named | 60 | 0.014 [0.009, 0.019] | 0.93 | 0.99 | 0.00 | 0.00 | – | 0.93 | 0.93 | – |
-| qwen3.5:9b † | abstract | 140 | 0.105 [0.085, 0.125] | 0.55 | 0.87 | 0.43 | 0.21 | – | 0.68 | 0.55 | – |
+| qwen3.5:9b † | abstract | 160 | 0.106 [0.085, 0.125] | 0.55 | 0.87 | 0.40 | 0.21 | – | 0.69 | 0.55 | – |
 | gemma4:e4b † | abstract | 200 | 0.127 [0.103, 0.157] | 0.46 | 0.84 | 0.82 | 0.24 | – | 0.70 | 0.46 | – |
 | random | named | 60 | 0.130 [0.102, 0.160] | 0.40 | 0.84 | 0.60 | 0.32 | – | 0.40 | 0.40 | – |
-| qwen3.5:9b † | named | 154 | 0.134 [0.116, 0.151] | 0.42 | 0.79 | 0.44 | 0.31 | – | 0.72 | 0.42 | – |
+| qwen3.5:9b † | named | 160 | 0.133 [0.115, 0.151] | 0.42 | 0.79 | 0.42 | 0.31 | – | 0.72 | 0.42 | – |
 | gemma4:e4b † | named | 200 | 0.176 [0.153, 0.202] | 0.20 | 0.73 | 0.65 | 0.36 | – | 0.76 | 0.20 | – |
 | qwen3:14b | abstract | 140 | 0.210 [0.181, 0.242] | 0.11 | 0.69 | 1.21 | 0.56 | – | 0.49 | 0.11 | – |
-| qwen3:14b | named | 142 | 0.227 [0.200, 0.255] | 0.09 | 0.63 | 1.09 | 0.62 | – | 0.51 | 0.09 | – |
+| qwen3:14b | named | 155 | 0.231 [0.206, 0.258] | 0.08 | 0.63 | 1.12 | 0.64 | – | 0.50 | 0.08 | – |
 | qwen3:4b | named | 200 | 0.231 [0.217, 0.244] | 0.06 | 0.53 | 0.14 | 0.68 | – | 0.63 | 0.06 | – |
 | qwen3:4b | abstract | 80 | 0.242 [0.234, 0.250] | 0.01 | 0.49 | 0.09 | 0.79 | – | 0.55 | 0.01 | – |
 | mistral:7b | abstract | 180 | 0.270 [0.259, 0.280] | 0.00 | 0.48 | 0.28 | 0.72 | – | 0.48 | 0.00 | – |
@@ -129,9 +131,9 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-14T23:03:34.71841
 - **H4** (evaluated): Spearman rho(size, Brier) = -0.60 (negative = bigger is better; n = 5, p = 0.285)
 - **H5** (evaluated): Kendall tau synthetic vs semi-synthetic agent ranking = 1.00 (n = 8)
 - **H6** (evaluated): llama3.2:3b: Brier abstract - named = -0.016 (positive = names help); qwen3:4b: Brier abstract - named = +0.008 (positive = names help); gemma3:4b: Brier abstract - named = -0.000 (positive = names help); mistral:7b: Brier abstract - named = +0.013 (positive = names help); qwen3:14b: Brier abstract - named = +0.016 (positive = names help)
-- **B1** (evaluated): llama3.2:3b: Brier abstract - named = +0.011 over 40 tasks, Holm p = 0.176; qwen3:4b: Brier abstract - named = -0.002 over 40 tasks, Holm p = 1; gemma3:4b: Brier abstract - named = +0.003 over 40 tasks, Holm p = 1; mistral:7b: Brier abstract - named = -0.001 over 40 tasks, Holm p = 1; qwen3:14b: Brier abstract - named = +0.002 over 40 tasks, Holm p = 1
+- **B1** (evaluated): llama3.2:3b: Brier abstract - named = +0.011 over 40 tasks, Holm p = 0.176; qwen3:4b: Brier abstract - named = -0.002 over 40 tasks, Holm p = 1; gemma3:4b: Brier abstract - named = +0.003 over 40 tasks, Holm p = 1; mistral:7b: Brier abstract - named = +0.001 over 40 tasks, Holm p = 1; qwen3:14b: Brier abstract - named = +0.002 over 40 tasks, Holm p = 1
 - **B2** (evaluated): llama3.2:3b: Brier model - reference = +0.015 [-0.011, +0.039]; qwen3:4b: Brier model - reference = -0.025 [-0.048, -0.003]; gemma3:4b: Brier model - reference = +0.001 [-0.023, +0.025]; mistral:7b: Brier model - reference = +0.018 [-0.003, +0.039]; qwen3:14b: Brier model - reference = -0.007 [-0.029, +0.013]
-- **B3** (evaluated): llama3.2:3b: claims true 0.17 / reversed 0.15 / indirect 0.17 / confounded 0.15; qwen3:4b: claims true 0.08 / reversed 0.07 / indirect 0.05 / confounded 0.03; gemma3:4b: claims true 0.31 / reversed 0.23 / indirect 0.20 / confounded 0.25; mistral:7b: claims true 0.16 / reversed 0.14 / indirect 0.14 / confounded 0.15; qwen3:14b: claims true 0.30 / reversed 0.13 / indirect 0.25 / confounded 0.27
+- **B3** (evaluated): llama3.2:3b: claims true 0.17 / reversed 0.15 / indirect 0.17 / confounded 0.15; qwen3:4b: claims true 0.08 / reversed 0.07 / indirect 0.05 / confounded 0.03; gemma3:4b: claims true 0.31 / reversed 0.23 / indirect 0.20 / confounded 0.25; mistral:7b: claims true 0.16 / reversed 0.14 / indirect 0.13 / confounded 0.15; qwen3:14b: claims true 0.30 / reversed 0.13 / indirect 0.25 / confounded 0.27
 
 ## Reproducibility of seeded episodes
 

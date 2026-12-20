@@ -1,8 +1,8 @@
 # Axiom-Neuro results
 
-Auto-generated from `results/ledger.jsonl` (data as of 2026-12-20T07:35:23.867895+00:00). Do not edit by hand.
+Auto-generated from `results/ledger.jsonl` (data as of 2026-12-20T14:38:26.744820+00:00). Do not edit by hand.
 
-**Progress:** 23812 episodes scored, 307 failed attempts logged, 40 queued. Setup pending: none.
+**Progress:** 23852 episodes scored, 307 failed attempts logged, 20 queued. Setup pending: none.
 
 ## Gates
 
@@ -94,8 +94,8 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-20T07:35:23.86789
 | qwen3.5:9b † | abstract | 200 | 0.142 [0.119, 0.166] | 0.35 | 0.77 | 0.59 | 0.37 | – | 0.65 | 0.34 | – |
 | qwen3.5:9b † | named | 200 | 0.148 [0.130, 0.167] | 0.34 | 0.71 | 0.34 | 0.23 | – | 0.61 | 0.34 | – |
 | qwen3:14b | abstract | 200 | 0.175 [0.153, 0.197] | 0.26 | 0.72 | 0.87 | 0.28 | – | 0.46 | 0.26 | – |
-| qwen3.5:4b † | abstract | 180 | 0.185 [0.158, 0.212] | 0.18 | 0.71 | 0.84 | 0.46 | – | 0.63 | 0.18 | – |
-| qwen3.5:4b † | named | 119 | 0.198 [0.175, 0.221] | 0.15 | 0.67 | 0.78 | 0.33 | – | 0.64 | 0.15 | – |
+| qwen3.5:4b † | abstract | 200 | 0.182 [0.156, 0.208] | 0.18 | 0.72 | 0.81 | 0.45 | – | 0.61 | 0.18 | – |
+| qwen3.5:4b † | named | 139 | 0.200 [0.176, 0.225] | 0.14 | 0.66 | 0.78 | 0.32 | – | 0.64 | 0.14 | – |
 | qwen3:14b | named | 194 | 0.212 [0.194, 0.231] | 0.08 | 0.65 | 0.95 | 0.37 | – | 0.43 | 0.08 | – |
 | qwen3:4b | named | 60 | 0.238 [0.232, 0.244] | 0.05 | 0.41 | 0.05 | 0.25 | – | 0.48 | 0.05 | – |
 | qwen3:4b | abstract | 100 | 0.241 [0.230, 0.250] | 0.07 | 0.43 | 0.14 | 0.29 | – | 0.57 | 0.07 | – |

@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-21T06:14:13.927786+00:00",
-  "episodes_ok": 23912,
+  "generated": "2026-12-21T23:56:46.609436+00:00",
+  "episodes_ok": 24244,
   "failed_attempts": 307,
-  "queued": 1040,
+  "queued": 708,
   "gates": {
     "fit_validated": {
       "passed": true,
@@ -439,6 +439,27 @@
       "ideal_on_own_data": 0.7714285714285715,
       "exact_train": 0.4789473684210526,
       "exact_heldout": 0.6666666666666666,
+      "parse_failures": 0.0,
+      "submit_rate": 1.0
+    },
+    "granite4:3b|synthetic|named": {
+      "agent": "granite4:3b",
+      "track": "synthetic",
+      "labels": "named",
+      "n": 23,
+      "exact": 0.043478260869565216,
+      "exact_lo": 0.0,
+      "exact_hi": 0.13043478260869565,
+      "edge_acc": 0.5797101449275361,
+      "brier": 0.31934637681159417,
+      "brier_lo": 0.26414567028985514,
+      "brier_hi": 0.37734070652173907,
+      "confident_wrong": 1.9130434782608696,
+      "trap_rate": 0.8,
+      "confound_handled": 0.7,
+      "ideal_on_own_data": 0.6956521739130435,
+      "exact_train": 0.043478260869565216,
+      "exact_heldout": NaN,
       "parse_failures": 0.0,
       "submit_rate": 1.0
     },
@@ -2003,10 +2024,93 @@
     }
   ],
   "replication": {
-    "waves": [],
-    "table": [],
-    "kendall_tau": null,
-    "n_agents": 0
+    "waves": [
+      1
+    ],
+    "table": [
+      {
+        "agent": "gemma3:4b",
+        "primary": 0.2418620972222222,
+        "waves": {
+          "1": 0.2385661111111111
+        },
+        "pooled": 0.2385661111111111,
+        "pooled_lo": 0.21553566666666665,
+        "pooled_hi": 0.2617783194444444
+      },
+      {
+        "agent": "llama3.2:3b",
+        "primary": 0.2979829634999999,
+        "waves": {
+          "1": 0.28571444444444444
+        },
+        "pooled": 0.28571444444444444,
+        "pooled_lo": 0.2575914861111111,
+        "pooled_hi": 0.3200040138888888
+      },
+      {
+        "agent": "mistral:7b",
+        "primary": 0.25557552333333333,
+        "waves": {
+          "1": 0.27499782608695655
+        },
+        "pooled": 0.27499782608695655,
+        "pooled_lo": 0.21536690217391305,
+        "pooled_hi": 0.33908302536231877
+      },
+      {
+        "agent": "oracle",
+        "primary": 0.04082614594444445,
+        "waves": {
+          "1": 0.04852497594444443
+        },
+        "pooled": 0.04852497594444443,
+        "pooled_lo": 0.03606182688333333,
+        "pooled_hi": 0.06185961725277778
+      },
+      {
+        "agent": "qwen3.5:9b",
+        "primary": 0.09683157407407408,
+        "waves": {
+          "1": 0.11333257575757574
+        },
+        "pooled": 0.11333257575757574,
+        "pooled_lo": 0.0702833143939394,
+        "pooled_hi": 0.17299251893939382
+      },
+      {
+        "agent": "qwen3:14b",
+        "primary": 0.13407175925925927,
+        "waves": {
+          "1": 0.15101190476190476
+        },
+        "pooled": 0.15101190476190476,
+        "pooled_lo": 0.13023586309523816,
+        "pooled_hi": 0.17327678571428573
+      },
+      {
+        "agent": "qwen3:4b",
+        "primary": 0.17645170634920634,
+        "waves": {
+          "1": 0.11701944444444443
+        },
+        "pooled": 0.11701944444444443,
+        "pooled_lo": 0.08535045833333332,
+        "pooled_hi": 0.14799363888888886
+      },
+      {
+        "agent": "scripted",
+        "primary": 0.04990591209259258,
+        "waves": {
+          "1": 0.03918531683333333
+        },
+        "pooled": 0.03918531683333333,
+        "pooled_lo": 0.030212135831944438,
+        "pooled_hi": 0.04999352895416666
+      }
+    ],
+    "kendall_tau": 0.8571428571428571,
+    "n_agents": 8
   },
   "reproducibility": {
     "pairs": 1021,

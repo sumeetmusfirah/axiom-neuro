@@ -68,6 +68,7 @@ models = [
   { name = "qwen3.5:9b", params_b = 9.0, minutes_per_episode = 14, added = "2026-11-04", digest = "56671c2ab938" },
   { name = "gemma4:e4b", params_b = 8.0, minutes_per_episode = 12, added = "2026-11-04", digest = "dc35e8d9c606" },
   { name = "qwen3.5:4b", params_b = 4.0, minutes_per_episode = 6, added = "2026-12-15", digest = "d8b0f5e9760c" },
+  { name = "granite4:3b", params_b = 3.0, minutes_per_episode = 5, added = "2026-12-21", digest = "89962fcc7523" },
 ]
 max_turns = 12
 temperature = 0.7

@@ -2,7 +2,7 @@
   "generated": "2026-12-21T06:14:13.927786+00:00",
   "episodes_ok": 23912,
   "failed_attempts": 307,
-  "queued": 0,
+  "queued": 540,
   "gates": {
     "fit_validated": {
       "passed": true,
@@ -2096,5 +2096,13 @@
       "digest": "d8b0f5e9760c"
     }
   ],
-  "waves": []
+  "waves": [
+    {
+      "wave": 1,
+      "seed": 20262025,
+      "n_tasks": 30,
+      "frozen_on": "2026-12-21",
+      "sha256": "b226493fe1ee09f97f3c175770dbeb0620965b2ef9b5cf3717d906c646603b3f"
+    }
+  ]
 }

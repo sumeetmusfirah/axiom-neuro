@@ -1,8 +1,8 @@
 # Axiom-Neuro results
 
-Auto-generated from `results/ledger.jsonl` (data as of 2026-12-21T23:56:46.609436+00:00). Do not edit by hand.
+Auto-generated from `results/ledger.jsonl` (data as of 2026-12-22T05:51:44.755716+00:00). Do not edit by hand.
 
-**Progress:** 24244 episodes scored, 307 failed attempts logged, 708 queued. Setup pending: none.
+**Progress:** 24474 episodes scored, 307 failed attempts logged, 538 queued. Setup pending: none.
 
 ## Gates
 
@@ -34,8 +34,9 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-21T23:56:46.60943
 | mistral:7b | named | 600 | 0.256 [0.244, 0.266] | 0.17 | 0.73 | 0.58 | 0.20 | 0.85 | 0.85 | 0.18 | 0.14 |
 | mistral:7b | abstract | 600 | 0.269 [0.257, 0.280] | 0.06 | 0.70 | 0.82 | 0.14 | 0.84 | 0.82 | 0.05 | 0.10 |
 | llama3.2:3b | abstract | 300 | 0.282 [0.271, 0.292] | 0.02 | 0.63 | 0.63 | 0.22 | 0.78 | 0.65 | 0.04 | 0.00 |
+| granite4:3b † | abstract | 26 | 0.285 [0.233, 0.336] | 0.08 | 0.64 | 1.27 | 0.60 | 0.70 | 0.77 | 0.08 | – |
+| granite4:3b † | named | 60 | 0.295 [0.261, 0.328] | 0.05 | 0.62 | 1.60 | 0.55 | 0.80 | 0.70 | 0.03 | 0.10 |
 | llama3.2:3b | named | 360 | 0.298 [0.287, 0.309] | 0.02 | 0.59 | 0.81 | 0.26 | 0.72 | 0.66 | 0.03 | 0.01 |
-| granite4:3b † | named | 23 | 0.319 [0.264, 0.377] | 0.04 | 0.58 | 1.91 | 0.80 | 0.70 | 0.70 | 0.04 | – |
 
 ## Results: Axiom-Neuro, semi-synthetic track (real ERP CORE trials)
 
@@ -164,11 +165,13 @@ Fresh task instances from the same hypothesis family, frozen after the primary s
 | --- | --- | --- | --- |
 | scripted | 0.050 | 0.039 | 0.039 [0.030, 0.050] |
 | oracle | 0.041 | 0.049 | 0.049 [0.036, 0.062] |
-| qwen3.5:9b | 0.097 | 0.113 | 0.113 [0.070, 0.173] |
+| qwen3.5:9b | 0.097 | 0.101 | 0.101 [0.061, 0.151] |
+| gemma4:e4b | 0.091 | 0.106 | 0.106 [0.074, 0.143] |
 | qwen3:4b | 0.176 | 0.117 | 0.117 [0.085, 0.148] |
-| qwen3:14b | 0.134 | 0.151 | 0.151 [0.130, 0.173] |
+| qwen3:14b | 0.134 | 0.132 | 0.132 [0.116, 0.149] |
+| qwen3.5:4b | 0.155 | 0.184 | 0.184 [0.143, 0.228] |
 | gemma3:4b | 0.242 | 0.239 | 0.239 [0.216, 0.262] |
-| mistral:7b | 0.256 | 0.275 | 0.275 [0.215, 0.339] |
+| mistral:7b | 0.256 | 0.250 | 0.250 [0.197, 0.307] |
 | llama3.2:3b | 0.298 | 0.286 | 0.286 [0.258, 0.320] |
 
-Ranking agreement, primary set vs all waves: Kendall tau = 0.86 (n = 8 agents).
+Ranking agreement, primary set vs all waves: Kendall tau = 0.82 (n = 10 agents).

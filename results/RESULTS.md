@@ -1,8 +1,8 @@
 # Axiom-Neuro results
 
-Auto-generated from `results/ledger.jsonl` (data as of 2026-12-22T05:51:44.755716+00:00). Do not edit by hand.
+Auto-generated from `results/ledger.jsonl` (data as of 2026-12-22T19:22:42.107157+00:00). Do not edit by hand.
 
-**Progress:** 24474 episodes scored, 307 failed attempts logged, 538 queued. Setup pending: none.
+**Progress:** 24692 episodes scored, 307 failed attempts logged, 440 queued. Setup pending: none.
 
 ## Gates
 
@@ -34,7 +34,7 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-22T05:51:44.75571
 | mistral:7b | named | 600 | 0.256 [0.244, 0.266] | 0.17 | 0.73 | 0.58 | 0.20 | 0.85 | 0.85 | 0.18 | 0.14 |
 | mistral:7b | abstract | 600 | 0.269 [0.257, 0.280] | 0.06 | 0.70 | 0.82 | 0.14 | 0.84 | 0.82 | 0.05 | 0.10 |
 | llama3.2:3b | abstract | 300 | 0.282 [0.271, 0.292] | 0.02 | 0.63 | 0.63 | 0.22 | 0.78 | 0.65 | 0.04 | 0.00 |
-| granite4:3b † | abstract | 26 | 0.285 [0.233, 0.336] | 0.08 | 0.64 | 1.27 | 0.60 | 0.70 | 0.77 | 0.08 | – |
+| granite4:3b † | abstract | 60 | 0.290 [0.256, 0.325] | 0.05 | 0.63 | 1.28 | 0.60 | 0.80 | 0.73 | 0.05 | 0.05 |
 | granite4:3b † | named | 60 | 0.295 [0.261, 0.328] | 0.05 | 0.62 | 1.60 | 0.55 | 0.80 | 0.70 | 0.03 | 0.10 |
 | llama3.2:3b | named | 360 | 0.298 [0.287, 0.309] | 0.02 | 0.59 | 0.81 | 0.26 | 0.72 | 0.66 | 0.03 | 0.01 |
 
@@ -59,7 +59,9 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-22T05:51:44.75571
 | gemma3:4b | abstract | 360 | 0.246 [0.236, 0.254] | 0.09 | 0.70 | 0.74 | 0.35 | 0.98 | 0.88 | 0.06 | 0.15 |
 | mistral:7b | named | 600 | 0.260 [0.247, 0.273] | 0.16 | 0.74 | 0.57 | 0.14 | 0.84 | 0.81 | 0.17 | 0.14 |
 | mistral:7b | abstract | 595 | 0.262 [0.250, 0.273] | 0.09 | 0.71 | 0.69 | 0.14 | 0.80 | 0.84 | 0.08 | 0.11 |
+| granite4:3b † | named | 60 | 0.279 [0.246, 0.313] | 0.07 | 0.68 | 1.40 | 0.50 | 0.88 | 0.77 | 0.05 | 0.10 |
 | llama3.2:3b | abstract | 300 | 0.282 [0.271, 0.294] | 0.02 | 0.63 | 0.64 | 0.23 | 0.82 | 0.68 | 0.03 | 0.01 |
+| granite4:3b † | abstract | 32 | 0.298 [0.244, 0.357] | 0.03 | 0.65 | 1.44 | 0.50 | 0.75 | 0.78 | 0.03 | 0.00 |
 | llama3.2:3b | named | 420 | 0.302 [0.292, 0.311] | 0.02 | 0.59 | 0.84 | 0.32 | 0.82 | 0.70 | 0.03 | 0.00 |
 
 ## Results: Axiom-Bio (real single cells, Sachs et al. 2005)
@@ -166,9 +168,9 @@ Fresh task instances from the same hypothesis family, frozen after the primary s
 | scripted | 0.050 | 0.039 | 0.039 [0.030, 0.050] |
 | oracle | 0.041 | 0.049 | 0.049 [0.036, 0.062] |
 | qwen3.5:9b | 0.097 | 0.101 | 0.101 [0.061, 0.151] |
-| gemma4:e4b | 0.091 | 0.106 | 0.106 [0.074, 0.143] |
+| gemma4:e4b | 0.091 | 0.105 | 0.105 [0.076, 0.137] |
 | qwen3:4b | 0.176 | 0.117 | 0.117 [0.085, 0.148] |
-| qwen3:14b | 0.134 | 0.132 | 0.132 [0.116, 0.149] |
+| qwen3:14b | 0.134 | 0.132 | 0.132 [0.115, 0.148] |
 | qwen3.5:4b | 0.155 | 0.184 | 0.184 [0.143, 0.228] |
 | gemma3:4b | 0.242 | 0.239 | 0.239 [0.216, 0.262] |
 | mistral:7b | 0.256 | 0.250 | 0.250 [0.197, 0.307] |

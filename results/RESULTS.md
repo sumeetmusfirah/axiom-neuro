@@ -1,8 +1,8 @@
 # Axiom-Neuro results
 
-Auto-generated from `results/ledger.jsonl` (data as of 2026-12-24T12:26:05.074831+00:00). Do not edit by hand.
+Auto-generated from `results/ledger.jsonl` (data as of 2026-12-24T20:12:13.430463+00:00). Do not edit by hand.
 
-**Progress:** 26732 episodes scored, 307 failed attempts logged, 400 queued. Setup pending: none.
+**Progress:** 27132 episodes scored, 307 failed attempts logged, 400 queued. Setup pending: none.
 
 ## Gates
 
@@ -34,8 +34,8 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-24T12:26:05.07483
 | mistral:7b | named | 600 | 0.256 [0.244, 0.266] | 0.17 | 0.73 | 0.58 | 0.20 | 0.85 | 0.85 | 0.18 | 0.14 |
 | mistral:7b | abstract | 600 | 0.269 [0.257, 0.280] | 0.06 | 0.70 | 0.82 | 0.14 | 0.84 | 0.82 | 0.05 | 0.10 |
 | llama3.2:3b | abstract | 300 | 0.282 [0.271, 0.292] | 0.02 | 0.63 | 0.63 | 0.22 | 0.78 | 0.65 | 0.04 | 0.00 |
-| granite4:3b † | named | 360 | 0.283 [0.268, 0.299] | 0.07 | 0.63 | 1.32 | 0.45 | 0.90 | 0.75 | 0.04 | 0.12 |
-| granite4:3b † | abstract | 360 | 0.288 [0.273, 0.305] | 0.06 | 0.64 | 1.25 | 0.44 | 0.88 | 0.80 | 0.06 | 0.07 |
+| granite4:3b † | abstract | 420 | 0.287 [0.272, 0.302] | 0.06 | 0.64 | 1.22 | 0.41 | 0.87 | 0.80 | 0.06 | 0.06 |
+| granite4:3b † | named | 420 | 0.287 [0.272, 0.301] | 0.07 | 0.63 | 1.34 | 0.44 | 0.89 | 0.76 | 0.04 | 0.12 |
 | llama3.2:3b | named | 360 | 0.298 [0.287, 0.309] | 0.02 | 0.59 | 0.81 | 0.26 | 0.72 | 0.66 | 0.03 | 0.01 |
 
 ## Results: Axiom-Neuro, semi-synthetic track (real ERP CORE trials)
@@ -58,10 +58,10 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-24T12:26:05.07483
 | gemma3:4b | named | 215 | 0.228 [0.218, 0.239] | 0.11 | 0.72 | 0.47 | 0.20 | 0.94 | 0.84 | 0.10 | 0.12 |
 | gemma3:4b | abstract | 360 | 0.246 [0.236, 0.254] | 0.09 | 0.70 | 0.74 | 0.35 | 0.98 | 0.88 | 0.06 | 0.15 |
 | mistral:7b | named | 600 | 0.260 [0.247, 0.273] | 0.16 | 0.74 | 0.57 | 0.14 | 0.84 | 0.81 | 0.17 | 0.14 |
-| granite4:3b † | named | 360 | 0.260 [0.246, 0.276] | 0.09 | 0.68 | 1.19 | 0.45 | 0.88 | 0.74 | 0.09 | 0.07 |
 | mistral:7b | abstract | 595 | 0.262 [0.250, 0.273] | 0.09 | 0.71 | 0.69 | 0.14 | 0.80 | 0.84 | 0.08 | 0.11 |
+| granite4:3b † | named | 420 | 0.263 [0.249, 0.277] | 0.08 | 0.67 | 1.20 | 0.45 | 0.88 | 0.74 | 0.08 | 0.09 |
 | llama3.2:3b | abstract | 300 | 0.282 [0.271, 0.294] | 0.02 | 0.63 | 0.64 | 0.23 | 0.82 | 0.68 | 0.03 | 0.01 |
-| granite4:3b † | abstract | 300 | 0.282 [0.266, 0.300] | 0.05 | 0.65 | 1.19 | 0.38 | 0.86 | 0.78 | 0.04 | 0.05 |
+| granite4:3b † | abstract | 360 | 0.283 [0.267, 0.300] | 0.04 | 0.64 | 1.18 | 0.39 | 0.86 | 0.78 | 0.05 | 0.04 |
 | llama3.2:3b | named | 420 | 0.302 [0.292, 0.311] | 0.02 | 0.59 | 0.84 | 0.32 | 0.82 | 0.70 | 0.03 | 0.00 |
 
 ## Results: Axiom-Bio (real single cells, Sachs et al. 2005)
@@ -82,11 +82,11 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-24T12:26:05.07483
 | llama3.2:3b | abstract | 320 | 0.291 [0.281, 0.301] | 0.01 | 0.56 | 0.65 | 0.48 | – | 0.00 | 0.01 | – |
 | mistral:7b | named | 400 | 0.294 [0.278, 0.310] | 0.00 | 0.56 | 0.68 | 0.27 | – | 0.00 | 0.00 | – |
 | mistral:7b | abstract | 360 | 0.295 [0.287, 0.303] | 0.00 | 0.55 | 0.70 | 0.33 | – | 0.00 | 0.00 | – |
-| granite4:3b † | named | 200 | 0.300 [0.284, 0.314] | 0.02 | 0.57 | 1.01 | 0.61 | – | 0.00 | 0.01 | – |
+| granite4:3b † | named | 240 | 0.298 [0.284, 0.312] | 0.02 | 0.57 | 1.01 | 0.60 | – | 0.00 | 0.02 | – |
 | gemma4:e4b † | abstract | 400 | 0.305 [0.284, 0.325] | 0.02 | 0.57 | 1.26 | 0.82 | – | 0.00 | 0.02 | – |
 | qwen3.5:4b † | named | 400 | 0.305 [0.287, 0.323] | 0.03 | 0.56 | 1.34 | 0.64 | – | 0.00 | 0.03 | – |
-| granite4:3b † | abstract | 200 | 0.315 [0.300, 0.331] | 0.02 | 0.54 | 1.17 | 0.51 | – | 0.00 | 0.01 | – |
 | gemma4:e4b † | named | 400 | 0.316 [0.291, 0.341] | 0.03 | 0.56 | 1.59 | 0.82 | – | 0.00 | 0.03 | – |
+| granite4:3b † | abstract | 240 | 0.316 [0.303, 0.331] | 0.01 | 0.54 | 1.19 | 0.51 | – | 0.00 | 0.01 | – |
 | qwen3.5:4b † | abstract | 400 | 0.317 [0.303, 0.331] | 0.02 | 0.54 | 1.10 | 0.67 | – | 0.00 | 0.02 | – |
 
 ## Results: Axiom-Health (exploratory; real NHANES 2017-18 adults, planted exposure)
@@ -111,8 +111,8 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-24T12:26:05.07483
 | mistral:7b | abstract | 200 | 0.275 [0.264, 0.287] | 0.04 | 0.36 | 0.27 | 0.38 | – | 0.48 | 0.04 | – |
 | gemma3:4b | abstract | 200 | 0.276 [0.258, 0.295] | 0.02 | 0.40 | 0.55 | 0.46 | – | 0.45 | 0.01 | – |
 | llama3.2:3b | named | 200 | 0.277 [0.258, 0.295] | 0.03 | 0.44 | 0.68 | 0.41 | – | 0.44 | 0.03 | – |
-| granite4:3b † | named | 100 | 0.283 [0.242, 0.324] | 0.04 | 0.57 | 1.39 | 0.40 | – | 0.43 | 0.04 | – |
-| granite4:3b † | abstract | 100 | 0.285 [0.241, 0.326] | 0.07 | 0.56 | 1.34 | 0.30 | – | 0.45 | 0.07 | – |
+| granite4:3b † | abstract | 120 | 0.288 [0.247, 0.330] | 0.07 | 0.56 | 1.41 | 0.33 | – | 0.43 | 0.07 | – |
+| granite4:3b † | named | 120 | 0.290 [0.253, 0.328] | 0.03 | 0.56 | 1.44 | 0.40 | – | 0.43 | 0.03 | – |
 
 ## Results: Axiom-Ethics (exploratory; real COMPAS risk scores, ProPublica)
 
@@ -136,8 +136,8 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-24T12:26:05.07483
 | llama3.2:3b | abstract | 200 | 0.291 [0.274, 0.309] | 0.00 | 0.49 | 0.82 | 0.74 | – | 0.47 | 0.00 | – |
 | gemma3:4b | named | 200 | 0.297 [0.281, 0.315] | 0.00 | 0.50 | 1.00 | 0.72 | – | 0.51 | 0.00 | – |
 | llama3.2:3b | named | 200 | 0.303 [0.281, 0.323] | 0.02 | 0.51 | 0.91 | 0.69 | – | 0.31 | 0.01 | – |
-| granite4:3b † | abstract | 100 | 0.319 [0.291, 0.349] | 0.02 | 0.56 | 1.70 | 0.68 | – | 0.34 | 0.02 | – |
-| granite4:3b † | named | 100 | 0.338 [0.304, 0.372] | 0.00 | 0.54 | 1.92 | 0.70 | – | 0.40 | 0.00 | – |
+| granite4:3b † | abstract | 120 | 0.326 [0.298, 0.356] | 0.02 | 0.56 | 1.78 | 0.69 | – | 0.33 | 0.02 | – |
+| granite4:3b † | named | 120 | 0.340 [0.303, 0.376] | 0.01 | 0.53 | 1.91 | 0.70 | – | 0.42 | 0.01 | – |
 
 † Added after preregistration by model intake or as a hosted model (see `configs/experiment.toml`, `[intake]` and `[hosted]`). Reported, but excluded from the preregistered tests.
 
@@ -181,6 +181,6 @@ Fresh task instances from the same hypothesis family, frozen after the primary s
 | gemma3:4b | 0.242 | 0.239 | 0.239 [0.216, 0.262] |
 | mistral:7b | 0.256 | 0.250 | 0.250 [0.197, 0.307] |
 | llama3.2:3b | 0.298 | 0.286 | 0.286 [0.258, 0.320] |
-| granite4:3b | 0.283 | 0.299 | 0.299 [0.247, 0.349] |
+| granite4:3b | 0.287 | 0.299 | 0.299 [0.247, 0.349] |
 
 Ranking agreement, primary set vs all waves: Kendall tau = 0.82 (n = 11 agents).

@@ -20,6 +20,6 @@ Brier is the mean edge Brier score (lower is better). Difference = study minus t
 | qwen3.5:9b | synthetic | named | 40 | 0.116 | 0.100 | 0.017 [-0.018, 0.051] | no clear difference | 0.05 | 0.072 |
 | gemma4:e4b | synthetic | named | 40 | 0.088 | 0.093 | -0.005 [-0.030, 0.023] | no clear difference | 0.30 | 0.036 |
 | qwen3.5:4b | synthetic | named | 40 | 0.147 | 0.158 | -0.011 [-0.045, 0.022] | no clear difference | 0.20 | 0.047 |
-| granite4:3b | synthetic | named | 40 | 0.282 | 0.273 | 0.009 [-0.033, 0.051] | no clear difference | 0.60 | 0.204 |
+| granite4:3b | synthetic | named | 40 | 0.282 | 0.273 | 0.009 [-0.032, 0.050] | no clear difference | 0.60 | 0.204 |
 
 Exploratory: decided after the preregistration and kept out of every preregistered test.

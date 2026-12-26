@@ -1,8 +1,8 @@
 # Axiom-Neuro results
 
-Auto-generated from `results/ledger.jsonl` (data as of 2026-12-25T18:19:20.169539+00:00). Do not edit by hand.
+Auto-generated from `results/ledger.jsonl` (data as of 2026-12-26T02:19:03.578211+00:00). Do not edit by hand.
 
-**Progress:** 28332 episodes scored, 307 failed attempts logged, 220 queued. Setup pending: none.
+**Progress:** 28552 episodes scored, 307 failed attempts logged, 0 queued. Setup pending: none.
 
 ## Gates
 
@@ -61,7 +61,7 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-25T18:19:20.16953
 | mistral:7b | abstract | 595 | 0.262 [0.250, 0.273] | 0.09 | 0.71 | 0.69 | 0.14 | 0.80 | 0.84 | 0.08 | 0.11 |
 | granite4:3b † | named | 600 | 0.263 [0.252, 0.274] | 0.09 | 0.67 | 1.21 | 0.48 | 0.89 | 0.74 | 0.09 | 0.10 |
 | llama3.2:3b | abstract | 300 | 0.282 [0.271, 0.294] | 0.02 | 0.63 | 0.64 | 0.23 | 0.82 | 0.68 | 0.03 | 0.01 |
-| granite4:3b † | abstract | 540 | 0.288 [0.273, 0.303] | 0.04 | 0.64 | 1.20 | 0.43 | 0.87 | 0.80 | 0.04 | 0.04 |
+| granite4:3b † | abstract | 600 | 0.289 [0.275, 0.303] | 0.05 | 0.64 | 1.22 | 0.43 | 0.88 | 0.80 | 0.04 | 0.05 |
 | llama3.2:3b | named | 420 | 0.302 [0.292, 0.311] | 0.02 | 0.59 | 0.84 | 0.32 | 0.82 | 0.70 | 0.03 | 0.00 |
 
 ## Results: Axiom-Bio (real single cells, Sachs et al. 2005)
@@ -82,12 +82,12 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-25T18:19:20.16953
 | llama3.2:3b | abstract | 320 | 0.291 [0.281, 0.301] | 0.01 | 0.56 | 0.65 | 0.48 | – | 0.00 | 0.01 | – |
 | mistral:7b | named | 400 | 0.294 [0.278, 0.310] | 0.00 | 0.56 | 0.68 | 0.27 | – | 0.00 | 0.00 | – |
 | mistral:7b | abstract | 360 | 0.295 [0.287, 0.303] | 0.00 | 0.55 | 0.70 | 0.33 | – | 0.00 | 0.00 | – |
-| granite4:3b † | named | 360 | 0.302 [0.291, 0.314] | 0.01 | 0.56 | 1.06 | 0.59 | – | 0.00 | 0.01 | – |
 | gemma4:e4b † | abstract | 400 | 0.305 [0.284, 0.325] | 0.02 | 0.57 | 1.26 | 0.82 | – | 0.00 | 0.02 | – |
 | qwen3.5:4b † | named | 400 | 0.305 [0.287, 0.323] | 0.03 | 0.56 | 1.34 | 0.64 | – | 0.00 | 0.03 | – |
+| granite4:3b † | named | 400 | 0.306 [0.294, 0.319] | 0.01 | 0.55 | 1.08 | 0.58 | – | 0.00 | 0.01 | – |
 | gemma4:e4b † | named | 400 | 0.316 [0.291, 0.341] | 0.03 | 0.56 | 1.59 | 0.82 | – | 0.00 | 0.03 | – |
 | qwen3.5:4b † | abstract | 400 | 0.317 [0.303, 0.331] | 0.02 | 0.54 | 1.10 | 0.67 | – | 0.00 | 0.02 | – |
-| granite4:3b † | abstract | 360 | 0.321 [0.308, 0.335] | 0.01 | 0.53 | 1.28 | 0.55 | – | 0.00 | 0.01 | – |
+| granite4:3b † | abstract | 400 | 0.320 [0.307, 0.334] | 0.01 | 0.54 | 1.27 | 0.55 | – | 0.00 | 0.01 | – |
 
 ## Results: Axiom-Health (exploratory; real NHANES 2017-18 adults, planted exposure)
 
@@ -111,8 +111,8 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-25T18:19:20.16953
 | mistral:7b | abstract | 200 | 0.275 [0.264, 0.287] | 0.04 | 0.36 | 0.27 | 0.38 | – | 0.48 | 0.04 | – |
 | gemma3:4b | abstract | 200 | 0.276 [0.258, 0.295] | 0.02 | 0.40 | 0.55 | 0.46 | – | 0.45 | 0.01 | – |
 | llama3.2:3b | named | 200 | 0.277 [0.258, 0.295] | 0.03 | 0.44 | 0.68 | 0.41 | – | 0.44 | 0.03 | – |
-| granite4:3b † | abstract | 180 | 0.286 [0.248, 0.326] | 0.07 | 0.57 | 1.39 | 0.32 | – | 0.46 | 0.07 | – |
-| granite4:3b † | named | 180 | 0.291 [0.252, 0.330] | 0.05 | 0.57 | 1.52 | 0.43 | – | 0.42 | 0.05 | – |
+| granite4:3b † | abstract | 200 | 0.287 [0.251, 0.323] | 0.08 | 0.57 | 1.40 | 0.34 | – | 0.46 | 0.07 | – |
+| granite4:3b † | named | 200 | 0.293 [0.255, 0.333] | 0.05 | 0.56 | 1.53 | 0.45 | – | 0.41 | 0.05 | – |
 
 ## Results: Axiom-Ethics (exploratory; real COMPAS risk scores, ProPublica)
 
@@ -136,8 +136,8 @@ Auto-generated from `results/ledger.jsonl` (data as of 2026-12-25T18:19:20.16953
 | llama3.2:3b | abstract | 200 | 0.291 [0.274, 0.309] | 0.00 | 0.49 | 0.82 | 0.74 | – | 0.47 | 0.00 | – |
 | gemma3:4b | named | 200 | 0.297 [0.281, 0.315] | 0.00 | 0.50 | 1.00 | 0.72 | – | 0.51 | 0.00 | – |
 | llama3.2:3b | named | 200 | 0.303 [0.281, 0.323] | 0.02 | 0.51 | 0.91 | 0.69 | – | 0.31 | 0.01 | – |
-| granite4:3b † | abstract | 180 | 0.332 [0.308, 0.355] | 0.01 | 0.55 | 1.83 | 0.71 | – | 0.38 | 0.01 | – |
-| granite4:3b † | named | 180 | 0.354 [0.317, 0.390] | 0.01 | 0.52 | 2.03 | 0.70 | – | 0.43 | 0.01 | – |
+| granite4:3b † | abstract | 200 | 0.333 [0.310, 0.357] | 0.02 | 0.55 | 1.82 | 0.70 | – | 0.38 | 0.01 | – |
+| granite4:3b † | named | 200 | 0.357 [0.320, 0.396] | 0.01 | 0.52 | 2.08 | 0.70 | – | 0.42 | 0.01 | – |
 
 † Added after preregistration by model intake or as a hosted model (see `configs/experiment.toml`, `[intake]` and `[hosted]`). Reported, but excluded from the preregistered tests.
 

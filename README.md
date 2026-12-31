@@ -13,7 +13,7 @@ Axiom-Neuro is a simulated cognitive-neuroscience lab with known ground truth, f
 Rebuilt from the ledger after every run. Full tables, both tracks, Axiom-Bio and the hypothesis tests are in [results/RESULTS.md](results/RESULTS.md).
 
 <!-- leaderboard:start -->
-_Axiom-Neuro, synthetic track, named labels. Data as of 2026-12-31T11:13:23.863275+00:00._
+_Axiom-Neuro, synthetic track, named labels. Data as of 2026-12-31T19:14:37.377828+00:00._
 
 | # | Agent | Edge Brier [95% CI] (lower is better) | Fell for trap | Episodes |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ _Axiom-Neuro, synthetic track, named labels. Data as of 2026-12-31T11:13:23.8632
 | 10 | mistral:7b | 0.256 [0.244, 0.266] | 0.20 | 600 |
 | 11 | granite4:3b † | 0.286 [0.273, 0.297] | 0.45 | 600 |
 | 12 | llama3.2:3b | 0.298 [0.287, 0.309] | 0.26 | 360 |
-| 13 | phi4-mini:3.8b † | 0.304 [0.293, 0.316] | 0.36 | 420 |
+| 13 | phi4-mini:3.8b † | 0.305 [0.294, 0.317] | 0.36 | 480 |
 
 † added after preregistration by model intake; not part of the preregistered tests.
 <!-- leaderboard:end -->

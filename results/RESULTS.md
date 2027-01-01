@@ -1,8 +1,8 @@
 # Axiom-Neuro results
 
-Auto-generated from `results/ledger.jsonl` (data as of 2027-01-01T09:20:41.359320+00:00). Do not edit by hand.
+Auto-generated from `results/ledger.jsonl` (data as of 2027-01-01T20:56:48.030655+00:00). Do not edit by hand.
 
-**Progress:** 31566 episodes scored, 307 failed attempts logged, 20 queued. Setup pending: none.
+**Progress:** 31586 episodes scored, 307 failed attempts logged, 0 queued. Setup pending: none.
 
 ## Gates
 
@@ -141,7 +141,7 @@ Auto-generated from `results/ledger.jsonl` (data as of 2027-01-01T09:20:41.35932
 | mistral:7b | abstract | 180 | 0.270 [0.259, 0.280] | 0.00 | 0.48 | 0.28 | 0.72 | – | 0.48 | 0.00 | – |
 | mistral:7b | named | 140 | 0.271 [0.257, 0.286] | 0.00 | 0.46 | 0.27 | 0.77 | – | 0.55 | 0.00 | – |
 | phi4-mini:3.8b † | named | 200 | 0.275 [0.262, 0.289] | 0.01 | 0.49 | 0.40 | 0.74 | – | 0.55 | 0.01 | – |
-| phi4-mini:3.8b † | abstract | 180 | 0.287 [0.275, 0.300] | 0.01 | 0.48 | 0.64 | 0.77 | – | 0.61 | 0.01 | – |
+| phi4-mini:3.8b † | abstract | 200 | 0.285 [0.273, 0.296] | 0.01 | 0.48 | 0.62 | 0.77 | – | 0.60 | 0.01 | – |
 | gemma3:4b | abstract | 200 | 0.289 [0.273, 0.303] | 0.01 | 0.50 | 0.82 | 0.68 | – | 0.34 | 0.01 | – |
 | llama3.2:3b | abstract | 200 | 0.291 [0.274, 0.309] | 0.00 | 0.49 | 0.82 | 0.74 | – | 0.47 | 0.00 | – |
 | gemma3:4b | named | 200 | 0.297 [0.281, 0.315] | 0.00 | 0.50 | 1.00 | 0.72 | – | 0.51 | 0.00 | – |

@@ -1,8 +1,8 @@
 {
-  "generated": "2027-01-01T09:20:41.359320+00:00",
-  "episodes_ok": 31566,
+  "generated": "2027-01-01T20:56:48.030655+00:00",
+  "episodes_ok": 31586,
   "failed_attempts": 307,
-  "queued": 20,
+  "queued": 0,
   "gates": {
     "fit_validated": {
       "passed": true,
@@ -1118,22 +1118,22 @@
       "agent": "phi4-mini:3.8b",
       "track": "compas",
       "labels": "abstract",
-      "n": 180,
-      "exact": 0.01111111111111111,
+      "n": 200,
+      "exact": 0.01,
       "exact_lo": 0.0,
-      "exact_hi": 0.02777777777777778,
-      "edge_acc": 0.4842592592592592,
-      "brier": 0.28737012356481495,
-      "brier_lo": 0.2745926578611114,
-      "brier_hi": 0.29995093646875004,
-      "confident_wrong": 0.6444444444444445,
-      "trap_rate": 0.7666666666666667,
+      "exact_hi": 0.025,
+      "edge_acc": 0.485,
+      "brier": 0.28452386120833345,
+      "brier_lo": 0.272970430625,
+      "brier_hi": 0.2960521464281251,
+      "confident_wrong": 0.62,
+      "trap_rate": 0.765,
       "confound_handled": null,
-      "ideal_on_own_data": 0.6111111111111112,
-      "exact_train": 0.011111111111111112,
+      "ideal_on_own_data": 0.6,
+      "exact_train": 0.01,
       "exact_heldout": NaN,
-      "parse_failures": 0.005555555555555556,
-      "submit_rate": 0.6611111111111111
+      "parse_failures": 0.005,
+      "submit_rate": 0.66
     },
     "phi4-mini:3.8b|compas|named": {
       "agent": "phi4-mini:3.8b",
@@ -2588,7 +2588,7 @@
     "identical_claims": 0.7394711067580804,
     "mean_abs_brier_diff": 0.02428685079986941
   },
-  "release_tag": null,
+  "release_tag": "results-2027-01-01",
   "models": [
     {
       "name": "llama3.2:3b",
